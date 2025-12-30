@@ -1,0 +1,36 @@
+/* 1. RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. VARIABLES */
+:root {
+  --primary: #4facfe;
+  --dark: #222;
+}
+
+/* 3. BASE STYLES */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* 4. LAYOUT */
+header, section, footer {
+  padding: 60px 40px;
+}
+
+/* 5. COMPONENTS */
+button {
+  background: var(--primary);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* 6. PAGE-SPECIFIC */
+#home {
+  min-height: 100vh;
+}
